@@ -1,5 +1,3 @@
-# Motivation
-
 Most of the applications created by software engineers out there are quite similar. They consist mainly as an interface between the client-side application, where the user inputs data, and the database, where this data have to be saved, update, removed or used to retrieve other data.
 
 After doing these kind of applications many times, it's possible to notice a similarity in the operations and the entities in a way that it makes it possible to abstract all the entities, models, operations and everything else.
