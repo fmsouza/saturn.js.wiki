@@ -5,5 +5,5 @@
 1. [Motivation][motivation]
 2. [Server configuration][server-conf]
 
-[motivation]: http:/github.com/fmsouza/saturn.js/wiki
+[motivation]: https://github.com/fmsouza/saturn.js/wiki/Motivation
 [server-conf]: http:/github.com/fmsouza/saturn.js/wiki
