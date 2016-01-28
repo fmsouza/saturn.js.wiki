@@ -27,15 +27,35 @@ Addresses the information to connect to the database.
 
 ## methods
 
-WIP
+A list of the HTTP methods that should be accepted by the server.
+
+Ex.:
+```
+{
+...
+methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
+...
+}
+```
 
 ## file-upload
 
-WIP
+Addresses the paths to store and retrieve the uploaded files.
+
+### keys
+
+* **path:** The path to the place where all the uploaded files should be stored. (Ex.: "/tmp/path/to/files/")
+* **route:** The base route to where the HTTP requests must be sent to retrieve the files. (Ex.: "/static" for "http://www.myserverdomain.com/static/filename.jpg")
 
 ## users
 
-WIP
+Configures how the users have to be configured and inserted in the database.
+
+### keys
+
+* **collection:** The name of the collection which will save the users.
+* **default-role:** The name of the pre-defined role(s) which every user will have when inserted. (Ex.: "admin")
+* **roles:** List of the system available roles. (Ex.: ["user", "admin", "manager"])
 
 ## access-policy
 
