@@ -33,7 +33,7 @@ Ex.:
 ```
 {
 ...
-methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
+"methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
 ...
 }
 ```
@@ -59,4 +59,20 @@ Configures how the users have to be configured and inserted in the database.
 
 ## access-policy
 
-WIP
+Configure the access policy for every route in the server. Each route corresponds to a collection in the database.
+
+### example
+
+```
+{
+...
+"access-policy": {
+
+    "/my_custom_route": {
+        "GET": {}
+    }
+
+},
+...
+}
+```
