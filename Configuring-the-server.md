@@ -45,7 +45,7 @@ Addresses the paths to store and retrieve the uploaded files.
 ### keys
 
 * **path:** The path to the place where all the uploaded files should be stored. (Ex.: "/tmp/path/to/files/")
-* **route:** The base route to where the HTTP requests must be sent to retrieve the files. (Ex.: "/static" for "http://www.myserverdomain.com/static/filename.jpg")
+* **route:** The base route to where the HTTP requests must be sent to retrieve the files. (Ex.: "/static" stands for "http://www.myserverdomain.com/static/filename.jpg")
 
 ## users
 
